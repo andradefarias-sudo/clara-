@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clara Costa de Carvalho — Currículo</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      background: #f0f2f5;
+      color: #333;
+      line-height: 1.55;
+      padding: 30px 15px;
+    }
+    .curriculo {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #fff;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      overflow: hidden;
+      padding: 40px 45px;
+    }
+    .header {
+      display: flex;
+      align-items: flex-start;
+      gap: 35px;
+      margin-bottom: 35px;
+      padding-bottom: 25px;
+      border-bottom: 1px solid #e8eef5;
+    }
+    .foto {
+      width: 140px;
+      height: 140px;
+      border-radius: 18px;
+      object-fit: cover;
+      border: 3px solid #1a4a7a;
+      flex-shrink: 0;
+      box-shadow: 0 3px 10px rgba(26, 74, 122, 0.15);
+      background: #e8eef5;
+    }
+    .info-principal {
+      flex: 1;
+      padding-top: 5px;
+    }
+    .nome {
+      font-size: 1.9rem;
+      font-weight: 700;
+      color: #1a4a7a;
+      margin-bottom: 4px;
+      letter-spacing: -0.3px;
+    }
+    .cargo {
+      font-size: 1.05rem;
+      color: #555;
+      margin-bottom: 18px;
+      font-weight: 500;
+    }
+    .secao-titulo {
+      font-size: 0.95rem;
+      font-weight: 700;
+      color: #1a4a7a;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      margin-bottom: 10px;
+      margin-top: 28px;
+    }
+    .secao-titulo:first-of-type {
+      margin-top: 0;
+    }
+    .contato p {
+      font-size: 0.92rem;
+      color: #444;
+      margin-bottom: 4px;
+    }
+    .contato strong {
+      color: #333;
+      font-weight: 600;
+    }
+    .conteudo p {
+      font-size: 0.95rem;
+      color: #444;
+      margin-bottom: 8px;
+      text-align: justify;
+    }
+    .experiencia-titulo {
+      font-weight: 600;
+      color: #222;
+      margin-bottom: 4px;
+    }
+    .formacao-periodo {
+      font-weight: 600;
+      color: #1a4a7a;
+    }
+    .voltar {
+      display: inline-block;
+      margin-top: 30px;
+      color: #1a4a7a;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+    .voltar:hover {
+      text-decoration: underline;
+    }
+    @media (max-width: 600px) {
+      .curriculo {
+        padding: 28px 22px;
+      }
+      .header {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 20px;
+      }
+      .foto {
+        width: 130px;
+        height: 130px;
+      }
+      .nome {
+        font-size: 1.6rem;
+      }
+      .contato {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="curriculo">
+    <div class="header">
+      <img src="foto.jpg" alt="Clara Costa de Carvalho" class="foto">
+      
+      <div class="info-principal">
+        <h1 class="nome">Clara Costa de Carvalho</h1>
+        <p class="cargo">Técnico em Informática</p>
+
+        <h2 class="secao-titulo">Contato</h2>
+        <div class="contato">
+          <p><strong>Telefone:</strong> (17) 99779-7350</p>
+          <p><strong>E-mail:</strong> carvaho.clara1@aluno.ifsp.edu.br</p>
+          <p><strong>Endereço:</strong> Rua Guilherme Mizurine, 195 — Cidade Indaiatuba</p>
+        </div>
+      </div>
+    </div>
+
+    <h2 class="secao-titulo">Objetivo</h2>
+    <div class="conteudo">
+      <p>
+        Busco uma vaga como Jovem Aprendiz para adquirir novos conhecimentos, 
+        desenvolver minhas habilidades profissionais e ganhar experiência no 
+        mercado de trabalho. Tenho vontade de aprender, sou dedicada, 
+        responsável e estou disposta a contribuir com o crescimento da empresa.
+      </p>
+    </div>
+
+    <h2 class="secao-titulo">Experiências</h2>
+    <div class="conteudo">
+      <p class="experiencia-titulo">Atuação no setor de Alimentação e Atendimento</p>
+      <p>
+        Experiência profissional em ambiente de restaurante, com atuação nas 
+        rotinas do estabelecimento, atendimento ao cliente e apoio às 
+        atividades operacionais.
+      </p>
+    </div>
+
+    <h2 class="secao-titulo">Formação: <span class="formacao-periodo">2026 – 2028</span></h2>
+    <div class="conteudo">
+      <p>
+        Atualmente, estou cursando Informática no Instituto Federal de São 
+        Paulo (IFSP), onde venho desenvolvendo meus conhecimentos e habilidades 
+        na área da tecnologia. Durante o curso, tenho a oportunidade de 
+        aprender sobre informática, programação e outras áreas relacionadas à 
+        computação, buscando aprimorar minhas competências e me preparar para 
+        futuras oportunidades acadêmicas e profissionais.
+      </p>
+    </div>
+
+    <h2 class="secao-titulo">Habilidades</h2>
+    <div class="conteudo">
+      <p>
+        Possuo conhecimentos em Python, HTML e CSS, com habilidades em lógica 
+        de programação, desenvolvimento de códigos, estruturação e estilização 
+        de páginas web. Também tenho conhecimentos na área de informática e 
+        busco aprimorar continuamente minhas habilidades em tecnologia e 
+        programação.
+      </p>
+    </div>
+
+    <a href="index.html" class="voltar">← Voltar ao início</a>
+  </div>
+</body>
+</html>

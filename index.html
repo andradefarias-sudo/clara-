@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Clara Costa de Carvalho | Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --primary: #4f46e5;
+      --primary-hover: #4338ca;
+      --secondary: #0f172a;
+      --bg: #f8fafc;
+      --card-bg: #ffffff;
+      --text: #1e293b;
+      --text-muted: #64748b;
+      --shadow: 0 10px 25px -5px rgb(0 0 0 / 0.08), 0 8px 10px -6px rgb(0 0 0 / 0.04);
+      --radius: 16px;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      line-height: 1.5;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      background: var(--card-bg);
+      border-bottom: 1px solid #e2e8f0;
+      padding: 1rem 1.5rem;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+    .header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .logo {
+      font-size: 1.25rem;
+      font-weight: 700;
+      color: var(--secondary);
+      text-decoration: none;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .logo-icon {
+      width: 32px; height: 32px;
+      background: linear-gradient(135deg, var(--primary), #818cf8);
+      border-radius: 8px;
+      display: flex; align-items: center; justify-content: center;
+      color: white; font-weight: 700; font-size: 0.9rem;
+    }
+    main { flex: 1; }
+    .hero {
+      text-align: center;
+      padding: 3.2rem 1.5rem 2.2rem;
+      max-width: 700px;
+      margin: 0 auto;
+    }
+    .hero h1 {
+      font-size: clamp(1.7rem, 5vw, 2.4rem);
+      font-weight: 700;
+      color: var(--secondary);
+      margin-bottom: 0.4rem;
+      letter-spacing: -0.025em;
+    }
+    .hero p { font-size: 1.05rem; color: var(--text-muted); }
+    .options {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 1.5rem 3.5rem;
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1.4rem;
+    }
+    @media (min-width: 900px) {
+      .options { grid-template-columns: repeat(3, 1fr); }
+    }
+    .option-card {
+      background: var(--card-bg);
+      border-radius: var(--radius);
+      padding: 1.75rem 1.5rem;
+      box-shadow: var(--shadow);
+      border: 1px solid #e2e8f0;
+      display: flex;
+      flex-direction: column;
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+      text-decoration: none;
+      color: inherit;
+    }
+    .option-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1);
+      border-color: var(--primary);
+    }
+    .option-card h2 {
+      font-size: 1.15rem;
+      font-weight: 600;
+      margin-bottom: 0.45rem;
+      color: var(--secondary);
+    }
+    .option-card p {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      flex-grow: 1;
+      margin-bottom: 1.2rem;
+    }
+    .option-btn { font-weight: 600; font-size: 0.9rem; color: var(--primary); }
+    .option-card:hover .option-btn { color: var(--primary-hover); }
+    footer {
+      text-align: center;
+      padding: 1.4rem;
+      color: var(--text-muted);
+      font-size: 0.85rem;
+      border-top: 1px solid #e2e8f0;
+      background: var(--card-bg);
+    }
+    @media (max-width: 600px) {
+      .options { grid-template-columns: 1fr; max-width: 400px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="logo">
+        <span class="logo-icon">C</span>
+        Clara
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <h1>Clara Costa de Carvalho</h1>
+      <p>Técnico em Informática — IFSP</p>
+    </section>
+
+    <section class="options">
+      <a href="curriculo.html" class="option-card">
+        <h2>Currículo</h2>
+        <p>Formação, experiências, habilidades e objetivo profissional.</p>
+        <span class="option-btn">Acessar →</span>
+      </a>
+
+      <a href="entrevista.html" class="option-card">
+        <h2>Entrevista</h2>
+        <p>Vídeo e transcrição da conversa com pessoa idosa.</p>
+        <span class="option-btn">Acessar →</span>
+      </a>
+
+      <a href="formulario.html" class="option-card">
+        <h2>Cadastro</h2>
+        <p>Formulário HTML com vários tipos de campos.</p>
+        <span class="option-btn">Acessar →</span>
+      </a>
+</body>
+</html>
